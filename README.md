@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2b2b2b,100:6e6e6e&height=230&section=header&text=Hey%2C%20I%27m%20Rakib&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CST%20Student%20%7C%20Python%20%7C%20FastAPI&descAlignY=58" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2b2b2b,100:6e6e6e&height=230&section=header&text=Hey%2C%20I%27m%20Rakib&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20%7C%20FastAPI&descAlignY=58" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=6E7681&center=true&vCenter=true&width=600&lines=Building+with+Python+and+FastAPI;Problem+solving+with+C+and+C%2B%2B;Working+with+MySQL+and+PostgreSQL;Learn.+Build.+Share." alt="typing" />
 
@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-Hi, I'm **Md Rakibul Hasan Rakib**, a Computer Science and Technology diploma student.
+Hi, I'm **Rakibul Hasan Rakib**, a backend-focused developer who enjoys building clean, practical applications with Python, FastAPI and SQL databases.
 
 - 💻 I work with **C, C++, Python, MySQL and PostgreSQL**
 - 🌱 Currently learning **FastAPI** for backend development
