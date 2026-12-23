@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-Hi, I'm **Rakibul Hasan Rakib**, a backend-focused developer who enjoys building clean, practical applications with Python, FastAPI and SQL databases.
+Hi, I'm **MD Rakibul Hasan Rakib**, a backend-focused developer who enjoys building clean, practical applications with Python, FastAPI and SQL databases.
 
 - 💻 I work with **C, C++, Python, MySQL and PostgreSQL**
 - 🌱 Currently learning **FastAPI** for backend development
